@@ -1,0 +1,30 @@
+{
+  "name": "Кабинет — Хороший доктор",
+  "short_name": "Кабинет",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "../../admin/?clinic=horoshiy-doctor",
+  "scope": "../../",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F3F0",
+  "theme_color": "#0E2450",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
